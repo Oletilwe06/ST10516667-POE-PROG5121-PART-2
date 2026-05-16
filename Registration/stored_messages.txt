@@ -1,0 +1,30 @@
+STORED ON: 2026-05-10 18:13:35
+Recipient: +27123456789
+ MessageID: 0001
+ MessageHash: 00:1:howzitman?
+
+ MESSAGE:
+howzit man?
+----------------------------------------
+
+=====MESSAGE_SEPARATOR=====
+
+STORED ON: 2026-05-10 18:14:15
+Recipient: +27123456789
+ MessageID: 0002
+ MessageHash: 00:2:holloworld
+
+ MESSAGE:
+hollo world
+----------------------------------------
+
+=====MESSAGE_SEPARATOR=====
+
+STORED ON: 2026-05-10 20:51:05
+Recipient: +27123456789
+ MessageID: 0001
+ MessageHash: 00:1:howdoing?
+
+ MESSAGE:
+how are you doing?
+----------------------------------------
